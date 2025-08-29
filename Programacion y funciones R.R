@@ -48,3 +48,7 @@ matriz_cuadrada <- function(n) {
   print(matriz)
 }
 matriz_cuadrada(2)
+
+library(usethis)
+use_git()
+use_github()
